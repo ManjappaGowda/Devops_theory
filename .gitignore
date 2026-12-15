@@ -1,0 +1,156 @@
+
+# ==========================================
+# PYTHON CACHE FILES
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+.envrc
+
+# ==========================================
+# IDE AND EDITOR SETTINGS
+# ==========================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==========================================
+# LOG FILES
+# ==========================================
+*.log
+logs/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# PYTHON BUILD AND DISTRIBUTION
+# ==========================================
+build/
+dist/
+downloads/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.Python
+
+# ==========================================
+# TESTING AND CODE COVERAGE
+# ==========================================
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+.hypothesis/
+
+# ==========================================
+# PYTHON TYPE CHECKING AND LINTING
+# ==========================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==========================================
+# MACHINE LEARNING / DATA SCIENCE
+# ==========================================
+mlruns/
+wandb/
+.lightning/
+outputs/
+checkpoints/
+tensorboard/
+runs/
+
+# ==========================================
+# MODEL AND CHECKPOINT FILES
+# Uncomment if you don't want to upload models
+# ==========================================
+# *.pkl
+# *.joblib
+# *.h5
+# *.keras
+# *.pt
+# *.pth
+# *.onnx
+
+# ==========================================
+# DATASETS
+# Uncomment if datasets should not be uploaded
+# ==========================================
+# data/
+# datasets/
+# *.csv
+# *.xlsx
+# *.parquet
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ==========================================
+# DATABASE FILES
+# ==========================================
+*.sqlite3
+*.db
+
+# ==========================================
+# PYTHON FRAMEWORKS
+# ==========================================
+instance/
+.webassets-cache/
+local_settings.py
+
+# ==========================================
+# OTHER PYTHON TOOLS
+# ==========================================
+.pybuilder/
+target/
+__pypackages__/
+.pdm-python
+.pdm-build/
